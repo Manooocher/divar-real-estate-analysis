@@ -1,0 +1,23 @@
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Large data files
+*.csv
+*.parquet
+data/raw/*.csv
+
+# Outputs
+# figures/*.png
+# figures/*.jpg
+# *.html
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
