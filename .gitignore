@@ -12,6 +12,7 @@ data/raw/*.csv
 
 # Outputs
 # figures/*.png
+# notebooks/*.png
 # figures/*.jpg
 # *.html
 
